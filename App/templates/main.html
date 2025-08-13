@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>Music Player</title>
+    </head>
+    <body>
+        <div class="music-player"></div>
+        {%for item in page_obj%}
+        <div class="cover">
+            <img src="{{item.image.url}}"/>
+        </div>
+        <div class="title">
+            <h3>
+                {{item.artist}} 
+            </h3>
+        </div>
+    </body>
+</html>
